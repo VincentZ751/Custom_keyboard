@@ -1,0 +1,41 @@
+### KiCad ###
+# Temporary files and caches
+*.000
+*.bak
+*.bck
+*.tmp
+*~
+_autosave-*
+*.lck
+fp-info-cache
+
+# Local user settings
+*.kicad_prl
+
+# KiCad Backups
+*-backups/
+**/*-backups/*.zip
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_sym-bak
+*.kicad_mod-bak
+
+# KiCad 9.0+ Local Git History (Important!)
+.history/
+
+# Fabrication outputs — regenerate from source, don't need to be tracked
+plot/
+gerbers/
+*.pos
+*.drl
+*.gbr
+*.gbrjob
+
+# Netlists and Autorouter files
+*.net
+*.dsn
+*.ses
+
+### OS junk ###
+.DS_Store
+Thumbs.db
