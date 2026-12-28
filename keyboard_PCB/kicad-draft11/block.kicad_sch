@@ -7,8 +7,6 @@
 	(title_block
 		(title "Small block")
 		(date "2026-12-27")
-		(rev "draft 11")
-		(comment 1 "Linked to block.kicad_pcb")
 	)
 	(lib_symbols
 		(symbol "keyboard:Block_connector_9pin_right"
@@ -142,7 +140,7 @@
 				(pin passive line
 					(at 10.16 3.81 180)
 					(length 5.08)
-					(name "Row 3"
+					(name "Row_3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -160,7 +158,7 @@
 				(pin passive line
 					(at 10.16 0 180)
 					(length 5.08)
-					(name "Row 2"
+					(name "Row_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -178,7 +176,7 @@
 				(pin passive line
 					(at 10.16 -3.81 180)
 					(length 5.08)
-					(name "Row 1"
+					(name "Row_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -196,7 +194,7 @@
 				(pin passive line
 					(at 10.16 -7.62 180)
 					(length 5.08)
-					(name "Row 0"
+					(name "Row_0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -214,7 +212,7 @@
 				(pin passive line
 					(at 10.16 -11.43 180)
 					(length 5.08)
-					(name "Col 6"
+					(name "Col_6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -232,7 +230,7 @@
 				(pin passive line
 					(at 10.16 -15.24 180)
 					(length 5.08)
-					(name "Col 7"
+					(name "Col_7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1021,17 +1019,6 @@
 		)
 		(uuid "ab93b7d1-9a33-5c99-b99d-e4da918b2bcd")
 	)
-	(text "Unplug USB before snapping\nthe block on or off."
-		(exclude_from_sim no)
-		(at 58.42 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e1f7a53f-f323-5a84-823a-9d9351265b5e")
-	)
 	(junction
 		(at 40.64 91.44)
 		(diameter 0)
@@ -1046,6 +1033,36 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 58.42) (xy 86.36 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "027fb55d-bd1a-5127-9b39-79b6b307aebc")
+	)
+	(wire
+		(pts
+			(xy 73.66 39.37) (xy 86.36 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06ec9816-c644-5520-81e9-47b152cda836")
+	)
+	(wire
+		(pts
+			(xy 73.66 31.75) (xy 86.36 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "080beb57-102a-559a-8ace-aa139c132a83")
+	)
+	(wire
+		(pts
 			(xy 165.1 40.64) (xy 167.64 40.64)
 		)
 		(stroke
@@ -1053,6 +1070,16 @@
 			(type default)
 		)
 		(uuid "2dd3c556-802c-5bf6-b6dc-5a9483206ef3")
+	)
+	(wire
+		(pts
+			(xy 73.66 50.8) (xy 86.36 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34e05519-51b9-5eb1-8d73-6a0633f0a412")
 	)
 	(wire
 		(pts
@@ -1096,6 +1123,26 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 43.18) (xy 86.36 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "907e371b-8813-589c-9bd9-61d0df80ec3a")
+	)
+	(wire
+		(pts
+			(xy 73.66 35.56) (xy 76.2 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94314e85-f76f-5ddd-9419-34b23d397d90")
+	)
+	(wire
+		(pts
 			(xy 165.1 29.21) (xy 167.64 29.21)
 		)
 		(stroke
@@ -1116,6 +1163,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 27.94) (xy 76.2 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c32a6c72-198c-5f29-99be-7b6072764ba4")
+	)
+	(wire
+		(pts
 			(xy 40.64 91.44) (xy 53.34 91.44)
 		)
 		(stroke
@@ -1126,6 +1183,26 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 54.61) (xy 86.36 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbf5e950-730c-593d-ba55-6e95e23d22e6")
+	)
+	(wire
+		(pts
+			(xy 73.66 46.99) (xy 86.36 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cee3fba6-bd36-5c4b-a20b-cd4bba1ffdd2")
+	)
+	(wire
+		(pts
 			(xy 165.1 48.26) (xy 167.64 48.26)
 		)
 		(stroke
@@ -1133,6 +1210,76 @@
 			(type default)
 		)
 		(uuid "ef7e21fa-1387-590e-aa32-37bfd7ec61fd")
+	)
+	(label "COL7"
+		(at 86.36 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7eea808c-56fc-5bc1-a51a-1d34dba3364f")
+	)
+	(label "LED_27"
+		(at 86.36 31.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8efce62d-67e6-5464-9374-1f29413bab2d")
+	)
+	(label "COL6"
+		(at 86.36 54.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b6e8159a-c130-5057-9b65-1f58af96e653")
+	)
+	(label "ROW0"
+		(at 86.36 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dae97047-6d95-5ddc-ae23-7c9d082ace66")
+	)
+	(label "ROW3"
+		(at 86.36 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dfda0d11-14bc-5a5a-be3a-55e96042f8be")
+	)
+	(label "ROW1"
+		(at 86.36 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e31c79b5-0932-52f8-91fc-10d74448dda4")
+	)
+	(label "ROW2"
+		(at 86.36 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e6c81c7d-f58b-54fc-8763-8b9a1f548b7a")
 	)
 	(global_label "COL7"
 		(shape bidirectional)
@@ -1287,166 +1434,6 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 73.66 27.94) (xy 76.2 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c32a6c72-198c-5f29-99be-7b6072764ba4")
-	)
-	(wire
-		(pts
-			(xy 73.66 31.75) (xy 86.36 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "080beb57-102a-559a-8ace-aa139c132a83")
-	)
-	(label "LED_27"
-		(at 86.36 31.75 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8efce62d-67e6-5464-9374-1f29413bab2d")
-	)
-	(wire
-		(pts
-			(xy 73.66 35.56) (xy 76.2 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94314e85-f76f-5ddd-9419-34b23d397d90")
-	)
-	(wire
-		(pts
-			(xy 73.66 39.37) (xy 86.36 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06ec9816-c644-5520-81e9-47b152cda836")
-	)
-	(label "ROW3"
-		(at 86.36 39.37 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dfda0d11-14bc-5a5a-be3a-55e96042f8be")
-	)
-	(wire
-		(pts
-			(xy 73.66 43.18) (xy 86.36 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "907e371b-8813-589c-9bd9-61d0df80ec3a")
-	)
-	(label "ROW2"
-		(at 86.36 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e6c81c7d-f58b-54fc-8763-8b9a1f548b7a")
-	)
-	(wire
-		(pts
-			(xy 73.66 46.99) (xy 86.36 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cee3fba6-bd36-5c4b-a20b-cd4bba1ffdd2")
-	)
-	(label "ROW1"
-		(at 86.36 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e31c79b5-0932-52f8-91fc-10d74448dda4")
-	)
-	(wire
-		(pts
-			(xy 73.66 50.8) (xy 86.36 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34e05519-51b9-5eb1-8d73-6a0633f0a412")
-	)
-	(label "ROW0"
-		(at 86.36 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dae97047-6d95-5ddc-ae23-7c9d082ace66")
-	)
-	(wire
-		(pts
-			(xy 73.66 54.61) (xy 86.36 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbf5e950-730c-593d-ba55-6e95e23d22e6")
-	)
-	(label "COL6"
-		(at 86.36 54.61 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b6e8159a-c130-5057-9b65-1f58af96e653")
-	)
-	(wire
-		(pts
-			(xy 73.66 58.42) (xy 86.36 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "027fb55d-bd1a-5127-9b39-79b6b307aebc")
-	)
-	(label "COL7"
-		(at 86.36 58.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7eea808c-56fc-5bc1-a51a-1d34dba3364f")
 	)
 	(symbol
 		(lib_id "keyboard:P5V")
@@ -1671,6 +1658,82 @@
 			(project "block"
 				(path "/ff47d67a-b34a-5a90-99ad-69a930041ccf"
 					(reference "MH3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "keyboard:P5V")
+		(at 76.2 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36c911c4-2ffa-553b-bdfe-1c83caee02d0")
+		(property "Reference" "#PWR001"
+			(at 76.2 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "P5V"
+			(at 76.2 23.622 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70a27023-1cb1-515d-9415-1a6dbda0a624")
+		)
+		(instances
+			(project "block"
+				(path "/ff47d67a-b34a-5a90-99ad-69a930041ccf"
+					(reference "#PWR001")
 					(unit 1)
 				)
 			)
@@ -1987,6 +2050,83 @@
 		)
 	)
 	(symbol
+		(lib_id "keyboard:GND_right")
+		(at 76.2 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91e2b8d1-d9d1-5e55-b93f-949f400aefa8")
+		(property "Reference" "#PWR002"
+			(at 76.2 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 39.878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39540811-cd8b-5092-aa1c-241c96bc14b8")
+		)
+		(instances
+			(project "block"
+				(path "/ff47d67a-b34a-5a90-99ad-69a930041ccf"
+					(reference "#PWR002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "keyboard:Mounting_hole")
 		(at 113.03 93.98 0)
 		(unit 1)
@@ -2056,81 +2196,6 @@
 			(project "block"
 				(path "/ff47d67a-b34a-5a90-99ad-69a930041ccf"
 					(reference "MH2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "keyboard:Mounting_hole")
-		(at 104.14 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "caded882-eb93-53ee-bb81-849ffc294ca6")
-		(property "Reference" "MH1"
-			(at 102.108 97.282 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M2 screw hole"
-			(at 104.14 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "keyboard:screw_hole_M2"
-			(at 104.14 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 104.14 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "block"
-				(path "/ff47d67a-b34a-5a90-99ad-69a930041ccf"
-					(reference "MH1")
 					(unit 1)
 				)
 			)
@@ -2239,8 +2304,8 @@
 		)
 	)
 	(symbol
-		(lib_id "keyboard:P5V")
-		(at 76.2 27.94 0)
+		(lib_id "keyboard:Mounting_hole")
+		(at 104.14 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2248,9 +2313,20 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "36c911c4-2ffa-553b-bdfe-1c83caee02d0")
-		(property "Reference" "#PWR001"
-			(at 76.2 27.94 0)
+		(uuid "caded882-eb93-53ee-bb81-849ffc294ca6")
+		(property "Reference" "MH1"
+			(at 102.108 97.282 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2 screw hole"
+			(at 104.14 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2260,18 +2336,8 @@
 				)
 			)
 		)
-		(property "Value" "P5V"
-			(at 76.2 23.622 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 27.94 0)
+		(property "Footprint" "keyboard:screw_hole_M2"
+			(at 104.14 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2282,7 +2348,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 27.94 0)
+			(at 104.14 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2293,7 +2359,8 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 27.94 0)
+			(at 104.14 93.98 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2301,91 +2368,11 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "70a27023-1cb1-515d-9415-1a6dbda0a624")
 		)
 		(instances
 			(project "block"
 				(path "/ff47d67a-b34a-5a90-99ad-69a930041ccf"
-					(reference "#PWR001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "keyboard:GND_right")
-		(at 76.2 35.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "91e2b8d1-d9d1-5e55-b93f-949f400aefa8")
-		(property "Reference" "#PWR002"
-			(at 76.2 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 76.2 39.878 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "39540811-cd8b-5092-aa1c-241c96bc14b8")
-		)
-		(instances
-			(project "block"
-				(path "/ff47d67a-b34a-5a90-99ad-69a930041ccf"
-					(reference "#PWR002")
+					(reference "MH1")
 					(unit 1)
 				)
 			)
@@ -2556,4 +2543,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )

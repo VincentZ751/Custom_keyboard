@@ -7,8 +7,6 @@
 	(title_block
 		(title "Small block: Keys")
 		(date "2026-12-27")
-		(rev "draft 11")
-		(comment 1 "Linked to block.kicad_pcb")
 	)
 	(lib_symbols
 		(symbol "keyboard:Button"

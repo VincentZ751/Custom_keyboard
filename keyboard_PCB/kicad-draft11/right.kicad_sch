@@ -5,10 +5,8 @@
 	(uuid "1a0e29c4-7ffa-5b73-9694-7bf85b29319f")
 	(paper "A4")
 	(title_block
-		(title "Right half")
+		(title "Right_keyboard")
 		(date "2026-12-27")
-		(rev "draft 11")
-		(comment 1 "Linked to right.kicad_pcb")
 	)
 	(lib_symbols
 		(symbol "keyboard:Battery"
@@ -8151,4 +8149,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )
